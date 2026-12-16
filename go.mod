@@ -9,7 +9,7 @@ require (
 	github.com/charmbracelet/bubbletea/v2 v2.4.1
 	github.com/charmbracelet/lipgloss/v2 v2.1.1
 	github.com/fatih/color v1.19.0
-	github.com/go-git/go-git/v5 v5.19.4
+	github.com/go-git/go-git/v5 v5.19.5
 	github.com/go-logr/logr v1.4.4
 	github.com/go-logr/zapr v1.3.0
 	github.com/go-logr/zerologr v1.2.3
